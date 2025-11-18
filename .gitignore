@@ -5,3 +5,15 @@ __pycache__
 *.egg*
 node_modules/
 *.log
+
+# Model files (too large for git)
+gpt-oss-20b/
+gpt-oss-120b/
+*.safetensors
+*.gguf
+*.bin
+
+# Training outputs
+*-finetuned/
+training_data.jsonl
+training_data.json
